@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+
+# Large Language Models
+/home/mathavan/llama.cpp/models/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+
+# Generated vector database
+chroma_db/
+
+# Unstructured caches and downloads
+.unstructured/
+
+# Python-specific files
+__pycache__/
+*.pyc

@@ -1,0 +1,9 @@
+langchain
+langchain-community
+unstructured[all-docs]
+pypdf2
+pdfminer.six
+sentence-transformers
+chromadb
+llama-cpp-python
+huggingface-hub
